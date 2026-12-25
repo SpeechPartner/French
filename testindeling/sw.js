@@ -1,6 +1,6 @@
 // Service worker: maakt de app offline bruikbaar.
 // BELANGRIJK: verhoog CACHE_VERSION bij elke nieuwe versie, anders blijft de oude versie op het toestel.
-const CACHE_VERSION = "sp-testindeling-spfr-v7";
+const CACHE_VERSION = "sp-testindeling-spfr-v8";
 const ASSETS = [
   "./",
   "./index.html",
